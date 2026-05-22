@@ -1,0 +1,51 @@
+/*
+* 22th-11-2025
+*/
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body { 
+    height: 100vh; 
+    display: flex; 
+    justify-content: baseline; 
+    align-items: center; 
+    background: #0b0f1a; 
+    font-family: "Poppins", sans-serif; 
+    place-content: center; 
+} 
+
+.btn {
+    position: relative;
+    padding: 14px 41px ;
+    background: linear-gradient(90deg,#00e0 );
+    color: #fff;
+    border: none; 
+    border-radius: 50px;
+    cursor: grabbing; 
+    overflow: hidden; 
+    letter-spacing: 1px; 
+    font-weight: 500; 
+    box-shadow: 0 0 20px rgba(0, 191, 255, 01); 
+    transition: all 0.3 ease; 
+} 
+
+.btn::before{
+    content: "";
+    position: relative;
+    inset: 0;
+    background: linear-gradient(120deg,
+     transparent, rgb(255,255,255));
+     transform: translateX(-100%);
+     transition: 0.7s; 
+} 
+
+.btn:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 0 51px rgb(31, 227, 100); 
+    color: rgb(31, 227, 100);
+} 

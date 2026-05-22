@@ -1,0 +1,80 @@
+/*
+* 24th-11-2025
+*/
+
+body{
+    height: 100vh;
+    display: flex ;
+    justify-content: center;
+    align-items: center;
+    background: #222; 
+}
+
+button{
+    width: 10em;
+    position: relative;
+    height: 3em;
+    border: 3px ridge #ea7414;
+    outline: none;
+    border-radius: 0.3em;
+    background: transparent;
+    color: #fff;
+    transition: 1s;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+} 
+
+button::after{
+    content: '';
+    position: absolute;
+    top: -10px;
+    left: 3%;
+    width: 95%;
+    height: 40%;
+    background: #212121;
+    transition: 0.5s;
+    transform-origin: center;
+} 
+
+button::before{
+    content: '';
+    position: absolute;
+    top: 35px;
+    left: 3%;
+    width: 95%;
+    height: 40%;
+    background: #212121;
+    transition: 0.5s;
+    transform-origin: center; 
+} 
+
+button:hover::before,
+button:hover::after{
+    transform: scale(0);
+} 
+
+button:hover{
+    box-shadow: inset 0 0 18px #ea7414;
+} 
+
+button:hover::after{ 
+    content: '🔒'; 
+    position: initial; 
+    top: 45px; 
+    right: 31%; 
+    width: 95%; 
+    height: 40%; 
+    background: #212121; 
+    transition: 0.5s; 
+    transform-origin: center; 
+    border-radius: 20px; 
+    border: 3px  ridge #ea7414; 
+    padding: 7px; 
+    margin-left: 7px; 
+    border-style: initial; 
+    box-shadow: inset 0 0 11px #ea7414; 
+} 
+
+
+
